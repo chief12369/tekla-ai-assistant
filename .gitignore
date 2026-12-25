@@ -1,0 +1,26 @@
+# ---- 编译产物 ----
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# ---- 运行时数据 / 便携包 ----
+dist/
+data/
+logs/
+*.log
+
+# ---- 密钥与本地配置（绝不入库） ----
+config.json
+*.secret.json
+tools/config.backup.json
+tools/aliyun_test.py
+
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- 截图临时文件 ----
+tools/shots/
+_raw*.png

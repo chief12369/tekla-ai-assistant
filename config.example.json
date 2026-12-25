@@ -1,0 +1,38 @@
+{
+  "Endpoints": [
+    {
+      "Name": "OPC 网关 · 主用",
+      "BaseUrl": "https://opc.fiime.cn/api/model-service/v1",
+      "ApiKey": "在此填入你自己的密钥",
+      "Model": "glm-5-3",
+      "Enabled": true
+    },
+    {
+      "Name": "OPC 网关 · 备用密钥",
+      "BaseUrl": "https://opc.fiime.cn/api/model-service/v1",
+      "ApiKey": "在此填入你自己的密钥",
+      "Model": "opc-txt-v2",
+      "Enabled": true
+    },
+    {
+      "Name": "DeepSeek 官方 · V4 Flash",
+      "BaseUrl": "https://api.deepseek.com",
+      "ApiKey": "在此填入你自己的密钥",
+      "Model": "deepseek-flash",
+      "Enabled": true
+    },
+    {
+      "Name": "阿里云百炼 · DeepSeek V4.1 Flash",
+      "BaseUrl": "https://ws-05cpvzshk87038p4.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "ApiKey": "在此填入你自己的密钥",
+      "Model": "deepseek-v4.1-flash-1214",
+      "Enabled": true
+    }
+  ],
+  "Temperature": 0.2,
+  "MaxToolRounds": 30,
+  "Toolsets": "model,analytics,scripting",
+  "ConfirmWrites": true,
+  "ReadOnly": false,
+  "SystemPromptExtra": ""
+}
